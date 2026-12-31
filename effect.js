@@ -172,7 +172,7 @@ $('document').ready(function(){
 		// Stop any ongoing animations
 		$('#b1,#b2,#b3,#b4,#b5,#b6,#b7').stop();
 		
-		// Change IDs and animate to spell SALIHA
+		// Change IDs and animate to spell RIMSHA
 		$('#b1').attr('id','b11');
 		$('#b2').attr('id','b22');
 		$('#b3').attr('id','b33');
@@ -180,11 +180,11 @@ $('document').ready(function(){
 		$('#b5').attr('id','b55');
 		$('#b6').attr('id','b66');
 		
-		// Animate balloons to spell SALIHA responsively
-		$('#b11').animate({top: 240, left: startPos}, 500);                    // S
-		$('#b22').animate({top: 240, left: startPos + spacing}, 500);          // A
-		$('#b33').animate({top: 240, left: startPos + spacing * 2}, 500);      // L
-		$('#b44').animate({top: 240, left: startPos + spacing * 3}, 500);      // I
+		// Animate balloons to spell RIMSHA responsively
+		$('#b11').animate({top: 240, left: startPos}, 500);                    // R
+		$('#b22').animate({top: 240, left: startPos + spacing}, 500);          // I
+		$('#b33').animate({top: 240, left: startPos + spacing * 2}, 500);      // M
+		$('#b44').animate({top: 240, left: startPos + spacing * 3}, 500);      // S
 		$('#b55').animate({top: 240, left: startPos + spacing * 4}, 500);      // H
 		$('#b66').animate({top: 240, left: startPos + spacing * 5}, 500);      // A
 
